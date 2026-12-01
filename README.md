@@ -5,6 +5,7 @@ Rust CLI tool for packing sprite textures of any [supported format](https://docs
 It takes in 2 paths as CLI arguments, the first one being the source directory containing all sprites and the second one being the target file that will contain the arrays. The target file is not overwritten if it already exists.
 
 Cargo is required to compile the program, and can be used to run it too. Example packing the directory `sprites` into a file named `sprites.c` (execute in the same directory as `Cargo.toml`):
+
 ```bash
 cargo run sprites sprites.c
 ```
