@@ -42,7 +42,7 @@ fn main() {
                         if let Some(transparent_color) = args.alpha {
                             // Pack to B2G3R3, but optionally drop a color for transparency.
 
-                            if pixel.0[3] >= 1 {
+                            if pixel.0[3] < 128 {
                                 is_transparent = true;
                                 packed_pix = transparent_color;
                             } else {
