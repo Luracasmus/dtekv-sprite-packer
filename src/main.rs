@@ -14,7 +14,7 @@ struct Args {
     /// Directory containing source images
     source: PathBuf,
 
-    /// Target C header file
+    /// Target C file
     target: PathBuf,
     /// We can optionally "Sacrifice" a color to preserve transparency without extra storage.
     #[arg(short, long)]
