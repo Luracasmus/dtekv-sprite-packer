@@ -52,7 +52,7 @@ fn main() {
                                     | ((pixel.0[2] / 64) & 3)
                             };
                             if !is_transparent && packed_pix == transparent_color {
-                                packed_pix += 0b001000000
+                                packed_pix += 32
                             }
                         } else {
                             packed_pix = ((pixel.0[0] / 32) << 5)
@@ -68,7 +68,7 @@ fn main() {
                 });
 
                 output.push_str(&format!(
-                    "static const uint8_t {}[{}][{}] = {{{init}}};\n",
+                    "const uint8_t {}[{}][{}] = {{{init}}};\n",
                     {
                         let mut name = file.path();
                         name.set_extension(""); // Remove extension.
