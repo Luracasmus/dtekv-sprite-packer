@@ -66,6 +66,8 @@ fn main() {
 
                     init.push_str(&format!("{{{row_init}}},"));
                 });
+              
+                init.pop(); // Remove the last comma.
 
                 output.push_str(&format!(
                     "const uint8_t {}[{}][{}] = {{{init}}};\n",
