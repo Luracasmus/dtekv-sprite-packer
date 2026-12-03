@@ -1,12 +1,13 @@
 [package]
 name = "dtekv_sprite_packer"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2024"
 description = "Tool for packing sprites into a C file of arrays for the DTEK-V VGA output"
 repository = "https://github.com/Luracasmus/dtekv-sprite-packer"
 license-file = "LICENSE.txt"
 
 [dependencies]
+clap = { version = "4.6.10", features = ["derive"] }
 image = "0.25.10"
 
 [profile.dev]
